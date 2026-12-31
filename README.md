@@ -127,6 +127,6 @@ This project demonstrates how Machine Learning can be applied to flight ticket p
 
 ## Author
 
-**[Your Name]**
+Soumya sundar Parida
 
-GitHub: [Your GitHub Profile URL]
+GitHub: https://github.com/soumyasp16

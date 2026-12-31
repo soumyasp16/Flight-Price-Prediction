@@ -5,3 +5,11 @@ venv/
 .venv/
 .env
 .DS_Store
+# Ignore trained model files
+models/
+*.pkl
+*.joblib
+
+# Ignore temporary files
+__pycache__/
+.ipynb_checkpoints/
